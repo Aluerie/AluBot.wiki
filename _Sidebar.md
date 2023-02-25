@@ -4,7 +4,7 @@
 
 ## ⚒️Getting started
 * [🛠️ Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/Running-Installation-guide)
-* [Privacy Note](https://github.com/Aluerie/AluBot/wiki/Privacy-Note)
+* [🕵️ Privacy Note](https://github.com/Aluerie/AluBot/wiki/Privacy-Note)
 
 ## 🌌Miscellaneous 
 * [GitHub stats for the project](https://github.com/Aluerie/AluBot/wiki/GitHub-stats-for-the-project)

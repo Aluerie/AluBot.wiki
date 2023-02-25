@@ -1,9 +1,9 @@
 # Navigate the Wiki
 
-* [🏠Wiki Home](https://github.com/Aluerie/AluBot/wiki)
+* [🏠 Wiki Home](https://github.com/Aluerie/AluBot/wiki)
 
 ## ⚒️Getting started
-* [Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/Running-Installation-guide)
+* [🛠️ Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/Running-Installation-guide)
 * [Privacy Note](https://github.com/Aluerie/AluBot/wiki/Privacy-Note)
 
 ## 🌌Miscellaneous 

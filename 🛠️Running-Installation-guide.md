@@ -13,7 +13,7 @@ And I'm honestly not a very good programmer. Nevertheless,
    following template below and run the bot with an extra flag `py main.py --test` 
    
 ---
-`tlist.py` file content. Put it into the root of the project directory.
+* `tlist.py` file content. Put it into the root of the project directory.
 ```python
 """
 List of extensions from `./cogs` to test. The bot will load only extensions from that list. 

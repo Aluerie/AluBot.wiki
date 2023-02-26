@@ -12,6 +12,7 @@ And I'm honestly not a very good programmer. Nevertheless,
    * if you want to run test version of the bot then you need to create `tlist.py` file with 
    following template below and run the bot with an extra flag `py main.py --test` 
    
+`tlist.py` file content. Put it into the root of the project directory.
 ```python
 """
 List of extensions from `./cogs` to test. The bot will load only extensions from that list. 

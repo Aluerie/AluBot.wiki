@@ -13,7 +13,7 @@ And I'm honestly not a very good programmer. Nevertheless,
    following template below and run the bot with an extra flag `py main.py --test` 
    
 ---
-* `tlist.py` file content. Put it into the root of the project directory.
+* `test.py` file content. Put it into the root of the project directory.
 ```python
 """
 List of extensions from `./cogs` to test. The bot will load only extensions from that list. 
@@ -22,10 +22,10 @@ List of extensions from `./cogs` to test. The bot will load only extensions from
 
 Actual AluBot does not use this file at all, the bot just assumes the `test_list` empty
 """
-test_list = [  # for test bot
+test_extensions = (  # for test bot
     'embedmaker',  # just some cogs to test 
     'fun', 
     'error',  # global error handlers from there are handy
     'meta',  # it has /$help, /$setup, so you can look how your new commands looks here
-]
+)
 ```

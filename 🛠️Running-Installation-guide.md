@@ -20,12 +20,14 @@ List of extensions from `./cogs` to test. The bot will load only extensions from
 
 -- List them without `.py`-ending as in 'confessions' and not 'confessions.py'
 
-Actual AluBot does not use this file at all, the bot just assumes the `test_list` empty
+Actual AluBot does not use this file at all
 """
 TEST_EXTENSIONS = (  # for test bot
+    'jishaku',  # for well known jishaku cog
     'embedmaker',  # just some cogs to test 
     'fun', 
     'error',  # global error handlers from there are handy
     'meta',  # it has /$help, /$setup, so you can look how your new commands looks here
+    'fpc.dota'  # only for dota part in fpc module
 )
 ```

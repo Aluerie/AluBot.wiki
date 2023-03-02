@@ -22,7 +22,7 @@ List of extensions from `./cogs` to test. The bot will load only extensions from
 
 Actual AluBot does not use this file at all, the bot just assumes the `test_list` empty
 """
-test_extensions = (  # for test bot
+TEST_EXTENSIONS = (  # for test bot
     'embedmaker',  # just some cogs to test 
     'fun', 
     'error',  # global error handlers from there are handy

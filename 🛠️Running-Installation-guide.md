@@ -9,11 +9,11 @@ And I'm honestly not a very good programmer. Nevertheless,
 5. Replace discord ID variables in `cogs/utils/var.py` with your own values.
 6. Create SQL tables using `sql/tables.sql` definitions with console or run `py main.py db create`.
 7. Run the bot with `py main.py`.
-   * if you want to run test version of the bot then you need to create `tlist.py` file with 
+   * if you want to run test version of the bot then you need to create `_test.py` file with 
    following template below and run the bot with an extra flag `py main.py --test` 
    
 ---
-* `test.py` file content. Put it into the root of the project directory.
+* `_test.py` file content. Put it into the root of the project directory.
 ```python
 """
 List of extensions from `./cogs` to test. The bot will load only extensions from that list. 

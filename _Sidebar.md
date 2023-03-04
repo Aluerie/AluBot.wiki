@@ -3,7 +3,7 @@
 * [🏠 Wiki Home](https://github.com/Aluerie/AluBot/wiki)
 
 ## 👤For users
-* [🕵️ Privacy Policy and Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy)
+* [🕵️ Privacy Policy](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy)
 * [🖊️ Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%96%8A%EF%B8%8F-Terms-of-Service)
 
 ## ⚒️ For developers

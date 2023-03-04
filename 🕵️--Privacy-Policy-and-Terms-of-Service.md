@@ -1,7 +1,12 @@
-Some personal data is stored with a consent of the user.
- 
-Example of such commands is `/birthday set`. 
-If you are using the command - you are giving me consent to store your birthday data, 
-work with it and show to other people. 
+## AluBot Privacy Policy
+* 🕵️‍♀️ AluBot ('We', 'us' or 'our') store some personal information with a consent of the user. Example of such commands is `/birthday set`. If you are using the command - you are giving me consent to store your birthday data, work with it and show to other people. 
+* ⚙️ Also to provide our service, we may store partial message content, or snowflake IDs for the purposes of configuration, customization and analytics.
+All partial information is deleted when our bot is removed from your server.
+* ❗ Data is not shared with any third-parties.
 
-The bot has commands to delete your data, i.e. `/birthday remove`.
+## How do I request data deletion?
+* ✅ All such data has respective to delete your data, i.e. `/birthday remove`.
+
+## Privacy concerns? 
+
+* 📲 Use `/feedback` command to explain your concerns or if any `remove` command did not work due to a bug.

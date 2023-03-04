@@ -3,12 +3,11 @@
 * [🏠 Wiki Home](https://github.com/Aluerie/AluBot/wiki)
 
 ## 👤For users
-* [🕵️ Privacy Policy and Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy-and-Terms-of-Service)
-*
+* [🕵️ Privacy Policy and Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy)
+* [🖊️ Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%96%8A%EF%B8%8F-Terms-of-Service)
 
 ## ⚒️ For developers
 * [🛠️ Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/%F0%9F%9B%A0%EF%B8%8FRunning-Installation-guide)
-
 
 ## 🌌 Miscellaneous 
 * [🔬 GitHub stats for the project](https://github.com/Aluerie/AluBot/wiki/%F0%9F%94%AC-GitHub-stats-for-the-project)

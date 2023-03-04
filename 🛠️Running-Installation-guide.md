@@ -24,10 +24,13 @@ Actual AluBot does not use this file at all
 """
 TEST_EXTENSIONS = (  # for test bot
     'jishaku',  # for well known jishaku cog
-    'embedmaker',  # just some cogs to test 
-    'fun', 
+    # 'management', # bot owner tools
+    # 'management.sync', # if you just want ~sync command to sync slash commands 
     'error',  # global error handlers from there are handy
     'meta',  # it has /$help, /$setup, so you can look how your new commands looks here
+    #######################################
+    'embedmaker',  # just some cogs to test 
+    'fun', 
     'fpc.dota'  # only for dota part in fpc module
 )
 ```

@@ -37,7 +37,6 @@ And I'm honestly not a very good programmer. Nevertheless,
 ## Testing 
 * if you want to run test version of the bot then you need to create `_test.py` file with 
    following template below and run the bot with an extra flag `py main.py --test` 
----
 * `_test.py` file content. Put it into the root of the project directory.
 ```python
 """

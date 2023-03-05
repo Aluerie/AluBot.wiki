@@ -67,7 +67,7 @@ Myself, I use `systemd` for process managing. So I will leave the note for it. Y
 
 ```ini
 [Unit]
-Description=aluebot
+Description=alubot
 After=network-online.target
 
 [Service]

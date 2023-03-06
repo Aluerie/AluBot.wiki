@@ -21,7 +21,7 @@ And I'm honestly not a very good programmer. Nevertheless,
 3. Activate the venv with (for powershell-based terminal)
 
     ```ps1
-    ./venv/Scripts/activate.ps1
+    ./venv/Scripts/Activate.ps1
     ```
     Note: this step depends on your terminal and system, i.e. linux users use `source ./venv/bin/activate` here.
 4. Install dependencies with

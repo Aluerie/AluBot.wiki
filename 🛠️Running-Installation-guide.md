@@ -21,9 +21,11 @@ And I'm honestly not a very good programmer. Nevertheless,
 3. Activate the venv with (for powershell-based terminal)
 
     ```ps1
-    ./venv/Scripts/Activate.ps1
+    ./venv/Scripts/Activate.ps1 # powershell windows
+    source ./venv/bin/activate # ubuntu
+    # etc
     ```
-    Note: this step depends on your terminal and system, i.e. linux users use `source ./venv/bin/activate` here.
+    Note: as noted by #comments this step depends on your terminal and system.
 4. Install dependencies with
     ```ps1 
     python3 -m pip install -U -r requirements.txt

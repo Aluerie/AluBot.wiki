@@ -65,7 +65,7 @@ TEST_EXTENSIONS = (  # for test bot
 
 Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though. But still, here is how to use `systemd` to run the bot. Or just use `python main.py` to run the bot locally. 
 
-1. User `sudo nano /etc/systemd/system/alubot.service` and paste the following text into it
+1. Use `sudo nano /etc/systemd/system/alubot.service` and paste the following text into it
 
 ```ini
 [Unit]

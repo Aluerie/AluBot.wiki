@@ -18,7 +18,7 @@ And I'm honestly not a very good programmer. Nevertheless,
     ```ps1
     python3 -m venv venv
     ```
-3. Activate the venv with (for powershell-based terminal)
+3. Activate the venv with
 
     ```ps1
     ./venv/Scripts/Activate.ps1 # powershell windows

@@ -4,7 +4,9 @@ This repo is licensed with [Mozilla Public License 2.0](https://github.com/Aluer
 
 # 🫂 Acknoweldge and Sources
 
-Hopefully, I mentioned sources I used in code correcly as License demands, but I just want to highlight some sources. They really have a lot of educational value. And if reader of this somehow got to this wiki but hadnt visited/seen materials below - then I highly recommmend checking them out. 
+Hopefully, I mentioned sources I used in code correcly as License demands, but I just want to highlight some sources. They really have a lot of educational value. 
+
+And if reader of this somehow got to this wiki but hadnt visited/seen materials below - then I highly recommmend checking them out. 
 
 - [discord.py community](https://discord.gg/r3sSKJJ) with its countless help, useful tags and all kind of support. 
 - [RoboDanny](https://github.com/Rapptz/RoboDanny)

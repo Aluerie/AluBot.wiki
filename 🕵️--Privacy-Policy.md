@@ -5,7 +5,7 @@ All partial information is deleted when our bot is removed from your server.
 * ❗ Data is not shared with any third-parties.
 
 ## How do I request data deletion?
-* ✅ All such data has respective to delete your data, i.e. `/birthday remove`.
+* ✅ All such data has respective commands to delete your data, i.e. `/birthday remove`.
 
 ## Privacy concerns? 
 

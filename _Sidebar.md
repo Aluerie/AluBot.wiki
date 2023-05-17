@@ -11,6 +11,7 @@
 
 ## 🌌 Miscellaneous 
 * [🔬 GitHub stats for the project](https://github.com/Aluerie/AluBot/wiki/%F0%9F%94%AC-GitHub-stats-for-the-project)
+* [🚓 Credits, Licence, Copyright](https://github.com/Aluerie/AluBot/wiki/%F0%9F%9A%93-Credits,-Licence,-Copyright)
 
 ## 📲 Contact
 * 📞 Contact [Aluerie](https://discordapp.com/users/312204139751014400) on discord

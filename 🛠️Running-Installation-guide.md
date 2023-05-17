@@ -6,7 +6,7 @@ And I'm honestly not a very good programmer. Nevertheless,
 
 # Installation/Running Steps
 
-0. Python `3.10` or higher is required.
+0. Python `3.11` or higher is required. But lower versions will work with some minor tweaks. 
 
 1. Clone the repository with 
    

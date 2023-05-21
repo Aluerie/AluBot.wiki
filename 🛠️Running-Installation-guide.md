@@ -1,7 +1,7 @@
 ## Disclaimer
 
-I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server with link above,
-discord native interface or `$invite` command.
+I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server with link in README.md or discord native interface.
+
 And I'm honestly not a very good programmer. Nevertheless, 
 
 # Installation/Running Steps

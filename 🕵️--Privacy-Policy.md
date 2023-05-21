@@ -10,3 +10,7 @@ All partial information is deleted when our bot is removed from your server.
 ## Privacy concerns? 
 
 * 📲 Use `/feedback` command to explain your concerns or if any `remove` command did not work due to a bug.
+
+## Why this page exists, are you mad?
+
+* Ehm, actually, Discord requires bot developers to have Privacy Policy web-page for their bots, so I'm playing along. 

@@ -17,7 +17,7 @@ And I'm honestly not a very good programmer. Nevertheless,
 2. Set up venv with 
 
     ```ps1
-    python -m venv venv
+    py -m venv venv
     ```
 3. Activate the venv with
 

@@ -29,7 +29,7 @@ And I'm honestly not a very good programmer. Nevertheless,
     Note: as noted by #comments this step depends on your terminal and system.
 4. Install dependencies with
     ```ps1 
-    python -m pip install -U -r requirements.txt
+    py -m pip install -U -r requirements.txt
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the config parameters, credentials and passwords in it.
    * notable one is you will need to PostgreSQL 9.5 or higher to fill out `POSTGRES_URL`.

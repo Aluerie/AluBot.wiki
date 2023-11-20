@@ -34,8 +34,8 @@ And I'm honestly not a very good programmer. Nevertheless,
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the config parameters, credentials and passwords in it.
    * notable one is you will need to PostgreSQL 9.5 or higher to fill out `POSTGRES_URL`.
 6. Replace discord ID variables in files under `/utils/const` folder with your own snowflake IDs.
-7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `py main.py db create`.
-8. Run the bot with `py main.py` or read next section for testing.
+7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `py __main__.py db create`.
+8. Run the bot with `py __main__.py` or read next section for testing.
    
 ## Testing 
 * if you want to run test version of the bot then you need to create `_test.py` file with 
@@ -68,7 +68,7 @@ IGNORE_TEST = False
 
 ## Systemd
 
-Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though, dockers, whatever... But still, here is how to use `systemd` to run the bot. Or just use `python main.py` to run the bot locally. 
+Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though, dockers, whatever... But still, here is how to use `systemd` to run the bot. Or just use `python __main__.py` to run the bot locally. 
 
 1. Use `sudo nano /etc/systemd/system/alubot.service` and paste the following text into it
 

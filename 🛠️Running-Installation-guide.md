@@ -80,7 +80,7 @@ After=network-online.target
 [Service]
 Type=simple
 WorkingDirectory=/home/ubuntu/AluBot/
-ExecStart=/home/ubuntu/AluBot/venv/bin/python main.py
+ExecStart=/home/ubuntu/AluBot/venv/bin/python __main__.py
 User=ubuntu
 Restart=always
 

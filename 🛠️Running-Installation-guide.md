@@ -6,7 +6,7 @@ And I'm honestly not a very good programmer. Nevertheless,
 
 # Installation/Running Steps
 
-0. Python `3.11` or higher is required. But the code can work with (?)a lot of minor tweaks up to Python 3.8. So be mindful. 
+0. Python `3.12` or higher is required. 
 
 1. Clone the repository with 
    

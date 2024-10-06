@@ -68,7 +68,7 @@ sudo systemctl daemon-reload
 ```bash
 sudo systemctl enable alubot
 ```
-4. Now cook-book for commands which are somewhat self-explanatory
+4. Now remember the cook-book for commands which are somewhat self-explanatory:
 ```ps1
 sudo systemctl start alubot
 sudo systemctl restart alubot

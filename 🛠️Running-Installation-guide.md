@@ -1,10 +1,10 @@
-## Disclaimer
-
-I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server via discord native interface.
-
-And I'm honestly not a very good programmer. Nevertheless, 
 
 ## Installation/Running Steps
+
+> [!WARNING]  
+> I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server via discord native interface. And I'm honestly not a very good programmer. Nevertheless:
+
+Installations steps are as follows:
 
 0. Python `3.12` or higher is required. 
 
@@ -26,7 +26,7 @@ And I'm honestly not a very good programmer. Nevertheless,
     source ./venv/bin/activate # ubuntu
     # etc
     ```
-    Note: as noted by #comments this step depends on your terminal and system.
+    Please, note, as mentioned by #comments this step depends on your terminal and system.
 4. Install dependencies with
     ```ps1 
     py -m pip install -U -r requirements.txt

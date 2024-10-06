@@ -4,6 +4,7 @@
 
 ## ⚒️ For developers
 * [🛠️ Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/%F0%9F%9B%A0%EF%B8%8FRunning-Installation-guide)
+* [🤯 Development Tips](https://github.com/Aluerie/AluBot/wiki/%F0%9F%A4%AF-Development-Tips)
 
 ## 👤For users
 * [🕵️ Privacy Policy](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy)

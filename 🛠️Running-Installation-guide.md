@@ -1,5 +1,5 @@
 
-## Installation/Running Steps
+## 🎷Installation/Running Steps
 
 > [!WARNING]  
 > I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server via discord native interface. And I'm honestly not a very good programmer. Nevertheless:
@@ -37,11 +37,11 @@ Installations steps are as follows:
 7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `py __main__.py db create`.
 8. Run the bot with `py __main__.py`.
    
-## Process Managers
+## 🌊Process Managers
 
 Personally, I use `systemd` for process managing so I will leave a note for it. You can use anything you like though: dockers, simple manual `python __main__.py`, whatever... 
 
-### Systemd
+### 💉Systemd
 
 1. Use `sudo nano /etc/systemd/system/alubot.service` and paste the following text into it
 

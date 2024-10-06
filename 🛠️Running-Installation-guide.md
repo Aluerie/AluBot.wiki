@@ -4,7 +4,7 @@ I would probably prefer if you don't run an instance of my bot. You can invite t
 
 And I'm honestly not a very good programmer. Nevertheless, 
 
-# Installation/Running Steps
+## Installation/Running Steps
 
 0. Python `3.12` or higher is required. 
 
@@ -37,38 +37,11 @@ And I'm honestly not a very good programmer. Nevertheless,
 7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `py __main__.py db create`.
 8. Run the bot with `py __main__.py` or read next section for testing.
    
-## Testing 
-* if you want to run test version of the bot then you need to create `_test.py` file with 
-   following template below and run the bot with an extra flag `py main.py --test` (or just `-t`).
-* `_test.py` file content. Put it into the root of the project directory.
-```python
-"""
-List of extensions from `./cogs` to test. The bot will load only extensions from that list. 
+## Process Managers
 
--- List them without `.py`-ending as in 'confessions' and not 'confessions.py'
+Personally, I use `systemd` for process managing so I will leave a note for it. You can use anything you like though: dockers, simple manual `python __main__.py`, whatever... 
 
-Actual AluBot does not use this file at all
-"""
-TEST_EXTENSIONS = (  # for test bot
-    'jishaku',  # for well known jishaku cog
-    # 'management', # bot owner tools
-    # 'management.sync', # if you just want ~sync command to sync slash commands 
-    'error',  # global error handlers from there are handy
-    'meta',  # it has /$help, /$setup, so you can look how your new commands looks here
-    #######################################
-    'embedmaker',  # just some cogs to test 
-    'fun', 
-    'fpc.dota'  # only for dota part in fpc module
-)
-
-# Change this to `True` if you want to run
-# all extensions on test bot anyway
-IGNORE_TEST = False
-```
-
-## Systemd
-
-Myself, I use `systemd` for process managing. So I will leave the note for it. You can use anything you like though, dockers, whatever... But still, here is how to use `systemd` to run the bot. Or just use `python __main__.py` to run the bot locally. 
+### Systemd
 
 1. Use `sudo nano /etc/systemd/system/alubot.service` and paste the following text into it
 

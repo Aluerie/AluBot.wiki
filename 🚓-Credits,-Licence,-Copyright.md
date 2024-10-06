@@ -13,7 +13,6 @@ And if reader of this somehow got to this wiki but hadnt visited/seen materials 
 - [DuckBot](https://github.com/DuckBot-Discord/DuckBot)
 - [Soheab gist about app cmd cache](https://gist.github.com/Soheab/fed903c25b1aae1f11a8ca8c33243131#file-bot_subclass)
 - [Help command Walk by InterStella0](https://gist.github.com/InterStella0/b78488fb28cadf279dfd3164b9f0cf96$syn)
-- [Embed maker gist by imptype](https://gist.github.com/imptype/7b35c6769684fb68178e5719e5f81b6d)
 
 # ©️ Copyright
 

@@ -1,6 +1,6 @@
 ## Disclaimer
 
-I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server with link in README.md or discord native interface.
+I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server via discord native interface.
 
 And I'm honestly not a very good programmer. Nevertheless, 
 

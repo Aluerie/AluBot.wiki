@@ -47,7 +47,7 @@ Personally, I use `systemd` for process managing so I will leave a note for it. 
 
 ```ini
 [Unit]
-Description=alubot
+Description=mybot
 After=network-online.target
 
 [Service]
@@ -56,6 +56,7 @@ WorkingDirectory=/home/ubuntu/AluBot/
 ExecStart=/home/ubuntu/AluBot/venv/bin/python __main__.py
 User=ubuntu
 Restart=always
+RestartSec=10
 
 [Install]
 WantedBy=multi-user.target

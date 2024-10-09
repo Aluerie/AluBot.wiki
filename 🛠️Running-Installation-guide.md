@@ -17,7 +17,7 @@ Installations steps are as follows:
 2. Set up venv with 
 
     ```ps1
-    py -m venv venv
+    python3.12 -m venv venv
     ```
 3. Activate the venv with
 

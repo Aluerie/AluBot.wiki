@@ -19,6 +19,10 @@ Installations steps are as follows:
     ```ps1
     python3.12 -m venv venv
     ```
+
+> [!NOTE]  
+> Note to myself: I use `python3.12` as a command at VPS because it has many pythons installed and simply `py` on Windows as I keep it clean with only one Python installation (so the command above can be done with `py -m venv venv`.
+
 3. Activate the venv with
 
     ```ps1
@@ -29,7 +33,7 @@ Installations steps are as follows:
     Please, note, as mentioned by #comments this step depends on your terminal and system.
 4. Install dependencies with
     ```ps1 
-    py -m pip install -U -r requirements.txt
+    python3.12 -m pip install -U -r requirements.txt
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the needed config parameters, api-keys, credentials and passwords in it.
    * notable one is you will need to PostgreSQL 9.5 or higher to fill out `POSTGRES_URL`.

@@ -7,7 +7,7 @@
 * [🤯 Development Tips](https://github.com/Aluerie/AluBot/wiki/%F0%9F%A4%AF-Development-Tips)
 
 ## 👤For users
-* [](https://github.com/Aluerie/AluBot/wiki/%F0%9F%93%96-Features)
+* [📖 Features](https://github.com/Aluerie/AluBot/wiki/%F0%9F%93%96-Features)
 * [🕵️ Privacy Policy](https://github.com/Aluerie/AluBot/wiki/%F0%9F%95%B5%EF%B8%8F--Privacy-Policy)
 * [🖊️ Terms of Service](https://github.com/Aluerie/AluBot/wiki/%F0%9F%96%8A%EF%B8%8F-Terms-of-Service)
 

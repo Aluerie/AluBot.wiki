@@ -1,5 +1,5 @@
 ## 📃 AluBot Privacy Policy
-* 🕵️‍♀️ AluBot ('We', 'us' or 'our') store some personal information with a consent of the user. 
+* 🕵️‍♀️ AluBot ('We', 'us', 'our', 'I' or 'me') store some personal information with a consent of the user. 
     * Example of such commands is `/birthday set`. If you are using the command - you are giving me consent to store your birthday data, work with it and show to other people. 
 * ⚙️ Also to provide our service, we may store partial message content, or snowflake IDs for the purposes of configuration, customization and analytics.
 All partial information is deleted when our bot is removed from your server.

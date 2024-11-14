@@ -1,6 +1,6 @@
 All info in `/help` command of the bot. The following list is far from being complete, but still (#TODO: update the list):
 
-- [X] FPC (Favourite Player+Character) Notifications
+## FPC (Favourite Player+Character) Notifications
 
     Sends you notifications when your <ins>F</ins>avourite <ins>P</ins>layers pick your favourite <ins>C</ins>haracters
     (thus FPC abbreviation). Also edits messages to include post-game stats.

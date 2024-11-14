@@ -1,2 +1,2 @@
-* Follow etiquette 
-* Follow discord ToS
+* ☑️ Follow etiquette 
+* ☑️ Follow discord ToS

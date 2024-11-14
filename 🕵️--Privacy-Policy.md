@@ -4,6 +4,7 @@
 * ⚙️ Also to provide our service, we may store partial message content, or snowflake IDs for the purposes of configuration, customization and analytics.
 All partial information is deleted when our bot is removed from your server.
 * ❗ Data is not shared with any third-parties.
+* I don't know what more to say, I could copy some 10 pages agreement template, but it's just a small personal bot, I don't aim to do anything bad.
 
 ## 🤔 How do I request data deletion?
 * ✅ All such data has respective commands to delete your data, i.e. `/birthday remove`.
@@ -11,7 +12,3 @@ All partial information is deleted when our bot is removed from your server.
 ## 😨 Privacy concerns? 
 
 * 📲 Use `/feedback` command (or contact me any other way) to explain your concerns or if any `remove` command did not work due to a bug.
-
-## 🤬 Why this page exists, are you mad?
-
-* Ehm, actually, Discord requires bot developers to have Privacy Policy web-page for their bots, so I'm playing along. I didn't want to copy-paste 10 pages agreement templates though.

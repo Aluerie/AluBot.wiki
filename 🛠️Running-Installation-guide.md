@@ -17,11 +17,9 @@ Installations steps are as follows:
 2. Set up venv with 
 
     ```ps1
-    python3.12 -m venv venv
+    python3.12 -m venv venv # if many pythons installed (i.e. my own VPS)
+    py -m venv venv # i.e. windows with only one python 
     ```
-
-> [!NOTE]  
-> Note to myself: I use `python3.12` as a command at VPS because it has many pythons installed and simply `py` on Windows as I keep it clean with only one Python installation (so the command above can be done with `py -m venv venv`.
 
 3. Activate the venv with
 

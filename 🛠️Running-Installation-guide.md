@@ -35,7 +35,7 @@ Installations steps are as follows:
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the needed config parameters, api-keys, credentials and passwords in it.
    * notable one is you will need to PostgreSQL 9.5 or higher to fill out `POSTGRES_URL`.
-6. Replace discord ID variables in files under `/utils/const` folder with your own snowflake IDs.
+6. Replace discord ID and some other constant variables in files under `/utils/const` folder with your own snowflake IDs.
 7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `py __main__.py db create`.
 8. Run the bot with `py __main__.py`.
    

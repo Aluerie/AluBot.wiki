@@ -63,6 +63,8 @@ RestartSec=10
 [Install]
 WantedBy=multi-user.target
 ```
+> [!NOTE]  
+> I'm testing `RestartSec=30` at the moment, because Steam CM issues are annoying...
 
 > [!TIP]
 > A good template for `.service` files can be found in [gist by mikeshardmind](https://gist.github.com/mikeshardmind/4c88f17cc607e30be57a27a840fde617). The options are explained pretty well on [freedesktop.org](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).

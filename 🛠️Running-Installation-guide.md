@@ -32,6 +32,7 @@ Installations steps are as follows:
 4. Install dependencies with
     ```ps1 
     python3.12 -m pip install -U -r requirements.txt
+    py -m pip install -U -r requirements.txt
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the needed config parameters, api-keys, credentials and passwords in it.
    * notable one is you will need to PostgreSQL 9.5 or higher to fill out `POSTGRES_URL`.

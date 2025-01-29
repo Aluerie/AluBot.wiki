@@ -31,7 +31,7 @@ Installations steps are as follows:
     Please, note, as mentioned by #comments this step depends on your terminal and system.
 4. Install dependencies with
     ```ps1 
-    python3.12 -m pip install -U -r requirements.txt
+    python3.12 -m pip install -U -r requirements.txt # or
     py -m pip install -U -r requirements.txt
     ```
 5. Rename-copy `config.example.py` with `cp config.example.py config.py` to make `config.py` file and fill out all the needed config parameters, api-keys, credentials and passwords in it.

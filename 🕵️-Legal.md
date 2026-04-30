@@ -5,7 +5,7 @@
 * ⚙️ Also to provide our service, we may store partial message content, or snowflake IDs for the purposes of configuration, customization and analytics.
 All partial information is deleted when our bot is removed from your server.
 * ❗ Data is not shared with any third-parties.
-* I don't know what more to say, Discord just says in their developer policy that every public bot needs to provide a privacy policy so here it is.
+* ⚠️ I don't know what more to say, Discord just says in their developer policy that every public bot needs to provide a privacy policy so here it is.
 
 ### 1.1. 🤔 How do I request data deletion?
 

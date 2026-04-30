@@ -4,14 +4,14 @@
 
 ## ⚒️ For developers
 
-* [🛠️ Running/Installation guide](https://github.com/Aluerie/AluBot/wiki/Install-Guide)
-* [🤯 Practices Tips](https://github.com/Aluerie/AluBot/wiki/Practices)
-* [📚 Glossary](https://github.com/Aluerie/AluBot/wiki/Glossary)
+* [🛠️ Running Installation Guide](https://github.com/Aluerie/AluBot/wiki/🛠️-Running-Installation-Guide)
+* [🤯 Practices Tips](https://github.com/Aluerie/AluBot/wiki/🤯-Practices-Tips)
+* [📚 Glossary](https://github.com/Aluerie/AluBot/wiki/📚-Glossary)
 
 ## 👤For users
 
-* [📖 Features](https://github.com/Aluerie/AluBot/wiki/Features)
-* [🕵️ Legal](https://github.com/Aluerie/AluBot/wiki/Legal)
+* [📖 Features](https://github.com/Aluerie/AluBot/wiki/📖-Features)
+* [🕵️ Legal](https://github.com/Aluerie/AluBot/wiki/🕵️-Legal)
 
 ## 📲 Contact
 

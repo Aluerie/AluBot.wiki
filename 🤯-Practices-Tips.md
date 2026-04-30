@@ -1,4 +1,3 @@
-# 💪 Practices
 
 Here, I list some practices I follow for this repository. Mainly so I don't forget them in future myself, but hey.
 

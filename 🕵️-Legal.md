@@ -1,5 +1,3 @@
-# 📃 Legal
-
 ## 1. 🧑‍⚖️ AluBot Privacy Policy
 
 * 🕵️‍♀️ AluBot ('We', 'us', 'our', 'I' or 'me') store some personal information with a consent of the user.

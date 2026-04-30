@@ -1,5 +1,3 @@
-# Glossary
-
 Just some glossary so that I try to keep consistent terminology across the project since many discord.py related denominations can be described by multiple terms. This might help readers of the repository to navigate it.
 
 ## Terminology, short-words and abbreviations

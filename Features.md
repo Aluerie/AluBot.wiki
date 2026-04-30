@@ -3,6 +3,7 @@ All info in `/help` command of the bot. The following list is far from being com
 ## FPC (Favourite Player+Character) Notifications
 
 Sends you notifications when your Favourite Players pick your favourite Characters. Also edits messages to include post-game stats. The following games are currently supported:
+
 - Dota 2
 - League Of Legends
 

@@ -1,19 +1,19 @@
 > [!WARNING]
-> I would probably prefer if you don't run an instance of my bot. You can invite the bot to your server via discord native interface. And I'm honestly not a very good programmer. Nevertheless:
-
-Installations steps are as follows:
+> I would probably prefer if you don't run an instance of my bot. You can just invite the bot to your server. And I'm honestly not a very good programmer. Nevertheless:
 
 Requirements:
 
 * Python `3.12` or higher
 * SQL database, preferably `PostgreSQL`
 
+Installations steps are as follows:
+
 1. Clone the repository with
 
-   ```ps1
-   git clone https://github.com/Aluerie/AluBot
-   cd ./AluBot
-   ```
+    ```ps1
+    git clone https://github.com/Aluerie/AluBot
+    cd ./AluBot
+    ```
 
 2. Set up venv with your preferred Python package manager. This repository is already set up with `uv` so steps 2-4 will be automatically done by `uv` during `uv run src/main.py`, but feel free to use any other (`py`, `pdm`, ...) package/project manager.
 
@@ -45,3 +45,6 @@ Requirements:
 ## 🌊Process Managers
 
 Personally, I use `systemd` for process managing. You can use anything you like though: dockers, simple manual `python __main__.py`, etc. An example of my `.service` file is in the repository root folder.
+
+> [!TIP]
+> A good template for `.service` files can be found in [gist by mikeshardmind](https://gist.github.com/mikeshardmind/4c88f17cc607e30be57a27a840fde617). The options are explained pretty well on [freedesktop.org](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).

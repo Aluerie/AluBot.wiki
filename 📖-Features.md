@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 All info in `/help` command of the bot. The following list is far from being complete, but still (#TODO: update the list):
 
 ## FPC (Favourite Player+Character) Notifications

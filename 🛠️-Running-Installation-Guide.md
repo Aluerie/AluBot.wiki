@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 > [!WARNING]
 > I would probably prefer if you don't run an instance of my bot. You can just invite the bot to your server. And I'm honestly not a very good programmer. Nevertheless:
 
@@ -40,11 +42,11 @@ Installations steps are as follows:
 5. Rename-copy `config.example.toml` to `config.toml` and fill out all the needed config parameters, api-keys, credentials and passwords in it.
 6. Replace discord ID and some other constant variables in files under `/utils/const` folder with your own.
 7. Create SQL tables using definitions from `.sql`-files in `sql` folder with SQL console or run `uv run src/main.py db create`.
-8. Run the bot with `uv run src/main.py`. Note that my opinionated choice is to have working directory as project root folder and run the bot with `uv run src/main.py` over switching directory to `src` first.
+8. Run the bot with `uv run src/main.py` (or your preferred way to launch `.py` files). Note that I chose to have working directory as project root folder and run the bot with `uv run src/main.py` over switching directory to `src` first.
 
 ## 🌊Process Managers
 
 Personally, I use `systemd` for process managing. You can use anything you like though: dockers, simple manual `python __main__.py`, etc. An example of my `.service` file is in the repository root folder.
 
 > [!TIP]
-> A good template for `.service` files can be found in [gist by mikeshardmind](https://gist.github.com/mikeshardmind/4c88f17cc607e30be57a27a840fde617). The options are explained pretty well on [freedesktop.org](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).
+> A good template for `.service` files can be found in [gist by @mikeshardmind](https://gist.github.com/mikeshardmind/4c88f17cc607e30be57a27a840fde617). The options are explained pretty well at [freedesktop.org](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).

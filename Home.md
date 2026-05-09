@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 # Welcome to the AluBot wiki
 
-Please, use side-bar for table of content.
+Please, use sidebar to navigate the wiki.

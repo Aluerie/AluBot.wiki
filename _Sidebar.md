@@ -1,3 +1,5 @@
+<!-- markdownlint-disable MD041 -->
+
 # Navigate the Wiki
 
 * [🏠 Wiki Home](https://github.com/Aluerie/AluBot/wiki)
